@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "tagName": "v1.3.0",
-  "title": "Anime Haberleri v1.3.0",
-  "notes": "- Added full-screen pinch-to-zoom & double-tap cover image viewer for news articles and anime posters/banners (using HD extraLarge artwork)\n- Added instant search inside Saved News and Followed Anime\n- Added Followed Anime sorting (Soonest Release / En Yakın Çıkacaklar, Recently Added, Highest Score, A-Z, Newest Season) with live batch countdown refresh",
-  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.3.0.apk",
-  "apkName": "anime-haberleri-v1.3.0.apk",
+  "version": "1.4.0",
+  "tagName": "v1.4.0",
+  "title": "Anime Haberleri v1.4.0",
+  "notes": "- Anime Detail page now shows current aired episode count (e.g. 12 / 13) and total season count + total episodes in the series\n- Added Upcoming Episodes schedule card listing upcoming episodes with exact local dates, times, and live countdowns\n- Added Upcoming / Airing Sequel highlight banner and navigable Seasons & Sequels timeline right on the anime page",
+  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.4.0.apk",
+  "apkName": "anime-haberleri-v1.4.0.apk",
   "apkSizeBytes": 1874182,
-  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.3.0",
-  "publishedAt": "2026-12-22T09:13:53Z"
+  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.4.0",
+  "publishedAt": "2026-12-22T15:01:25Z"
 }
