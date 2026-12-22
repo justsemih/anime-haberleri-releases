@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
-  "tagName": "v1.2.2",
-  "title": "Anime Haberleri v1.2.2",
-  "notes": "- Calendar search now searches across ALL years on AniList (not just the currently selected season)\n- Anime cards now show each show's release season and year (e.g. Summer 2017 / Winter 2024)\n- Supports keyboard Search submit, status filters (Airing / Upcoming / Finished / Following), and Follow directly from global search results",
-  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.2.2.apk",
-  "apkName": "anime-haberleri-v1.2.2.apk",
-  "apkSizeBytes": 1857794,
-  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.2.2",
-  "publishedAt": "2026-12-22T08:55:53Z"
+  "version": "1.3.0",
+  "tagName": "v1.3.0",
+  "title": "Anime Haberleri v1.3.0",
+  "notes": "- Added full-screen pinch-to-zoom & double-tap cover image viewer for news articles and anime posters/banners (using HD extraLarge artwork)\n- Added instant search inside Saved News and Followed Anime\n- Added Followed Anime sorting (Soonest Release / En Yakın Çıkacaklar, Recently Added, Highest Score, A-Z, Newest Season) with live batch countdown refresh",
+  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.3.0.apk",
+  "apkName": "anime-haberleri-v1.3.0.apk",
+  "apkSizeBytes": 1874182,
+  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.3.0",
+  "publishedAt": "2026-12-22T09:13:53Z"
 }
