@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "tagName": "v1.2.0",
-  "title": "Anime Haberleri v1.2.0",
-  "notes": "- Scroll position is now preserved when returning from any article or anime detail\n- Added Turkish / English app language selector in Settings\n- Added Follow / Following for Calendar anime (with Following filter and Saved tab view)\n- Fixed truncated MyAnimeList and Anime Corner articles by loading full article bodies\n- Added smart AniList anime & studio autocomplete search in News with dedicated topic news fetching",
-  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.2.0.apk",
-  "apkName": "anime-haberleri-v1.2.0.apk",
-  "apkSizeBytes": 1825030,
-  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.2.0",
-  "publishedAt": "2026-12-22T08:25:16Z"
+  "version": "1.2.1",
+  "tagName": "v1.2.1",
+  "title": "Anime Haberleri v1.2.1",
+  "notes": "- Fixed news topic search so unrelated general articles never appear when searching an anime or studio\n- Added AniList franchise-wide text news search + keyboard Search submit (fixes Solo Leveling and multi-season titles)\n- Made the Calendar season/year header tappable with a Season & Year picker dialog (jump directly to any season from 1990 to 2027)",
+  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.2.1.apk",
+  "apkName": "anime-haberleri-v1.2.1.apk",
+  "apkSizeBytes": 1857798,
+  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.2.1",
+  "publishedAt": "2026-12-22T08:43:54Z"
 }
