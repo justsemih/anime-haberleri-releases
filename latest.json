@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "tagName": "v1.4.1",
-  "title": "Anime Haberleri v1.4.1",
-  "notes": "- Full canon season chain expansion (fixes long split-cour series like Re:ZERO S1-S5 splitting into separate entries)\n- Removed OVAs, specials, TV shorts, spin-offs, side stories, and 2-3 min chibi ONAs from anime detail pages (still searchable if desired)\n- Fixed season & episode counts to separate already released seasons/episodes from upcoming ones (e.g. Kusuriya shows 3 Seasons / 60 aired • +12 upcoming instead of 4 Seasons / 72)",
-  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.4.1.apk",
-  "apkName": "anime-haberleri-v1.4.1.apk",
-  "apkSizeBytes": 1890566,
-  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.4.1",
-  "publishedAt": "2026-12-22T15:23:07Z"
+  "version": "1.4.2",
+  "tagName": "v1.4.2",
+  "title": "Anime Haberleri v1.4.2",
+  "notes": "- Updated app launcher icon to the new minimalist faceless red Ayanokoji silhouette across all Android adaptive & legacy densities",
+  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.4.2.apk",
+  "apkName": "anime-haberleri-v1.4.2.apk",
+  "apkSizeBytes": 1900490,
+  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.4.2",
+  "publishedAt": "2026-12-23T06:28:19Z"
 }
