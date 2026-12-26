@@ -1,11 +1,11 @@
 {
-  "version": "1.4.2",
-  "tagName": "v1.4.2",
-  "title": "Anime Haberleri v1.4.2",
-  "notes": "- Updated app launcher icon to the new minimalist faceless red Ayanokoji silhouette across all Android adaptive & legacy densities",
-  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.4.2.apk",
-  "apkName": "anime-haberleri-v1.4.2.apk",
+  "version": "1.4.3",
+  "tagName": "v1.4.3",
+  "title": "Anime Haberleri v1.4.3",
+  "notes": "- Long-press any anime card (Calendar, Search, Following) or poster/header/season item on an anime's page to copy its AniList URL to the clipboard with haptic feedback and toast confirmation",
+  "apkUrl": "https://github.com/justsemih/anime-haberleri-releases/raw/main/apk/anime-haberleri-v1.4.3.apk",
+  "apkName": "anime-haberleri-v1.4.3.apk",
   "apkSizeBytes": 1900490,
-  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.4.2",
-  "publishedAt": "2026-12-23T06:28:19Z"
+  "releaseUrl": "https://github.com/justsemih/anime-haberleri-releases/releases/tag/v1.4.3",
+  "publishedAt": "2026-12-26T22:48:20Z"
 }
